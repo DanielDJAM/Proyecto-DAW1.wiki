@@ -1,6 +1,6 @@
 # Bienvenido a la wiki del proyecto Exchange 
 
-![]img/1.1.jpg
+![.]img/1.1.jpg
 
 
 
