@@ -2,7 +2,7 @@
   <li> <a href="https://github.com/DanielDJAM/Proyecto-DAW1/wiki">Home</a></li>
   <li> <a href="https://github.com/DanielDJAM/Proyecto-DAW1/wiki/An%C3%A1lisis-de-la-Aplicaci%C3%B3n">Análisis de la Aplicación </a>
   	<ul>
-  		<li>Diagrama de casos de uso</li> 
+  		<li><a href="https://github.com/DanielDJAM/Proyecto-DAW1/wiki/An%C3%A1lisis-de-la-Aplicaci%C3%B3n#diagrama-de-casos-de-uso">Diagrama de Casos de Uso</li> 
   		<li>Diagrama de clase</li>
   	</ul>
   </li>
