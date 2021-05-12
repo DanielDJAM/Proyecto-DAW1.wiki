@@ -1,21 +1,15 @@
 <ul>
-  <li> <a href="https://github.com/DanielDJAM/Proyecto-DAW1/wiki">Home</a>
+  <li> <a href="https://github.com/DanielDJAM/Proyecto-DAW1/wiki">Home</a></li>
+  <li>Análisis Técnico de la Aplicación.
   	<ul>
-  		<li>León</li>
-  		<li>Buitre</li>
-  		<li>Hiena</li>
+  		<li>Requisitos mínimos.</li>
+  		<li>Diagramas</li>
   	</ul>
   </li>
-  <li>Herbívoro
+  <li>Guía de Uso.
   	<ul>
-  		<li>Cabra</li>
-  		<li>Vaca</li>
-  	</ul>
-  </li>
-  <li>Omnívoro
-  	<ul>
-  		<li>Oso</li>
-  		<li>Urraca</li>
+  		<li>Registro de Usuario</li>
+  		<li>Metodos de pago</li>
   	</ul>
   </li>
 </ul>
