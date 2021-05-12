@@ -1,0 +1,1 @@
+Con motivo de realizar la actividad de final de curso en el primer año del CFGS Desarrollo de Aplicaciones Web, los alumnos: Álvarez Miranda, Daniel y García Dévora, Borja, han decidido desarrollar una aplicación (Descripción de lo que hace la app)
