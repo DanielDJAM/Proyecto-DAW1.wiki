@@ -5,7 +5,7 @@ Para comprender el desempeño de la aplicación hemos realizado un diagrama de c
 ===================================IMAGEN===============================
 
 
-## Diagrama de clases
+## Diagrama de Clases
 
 Del mismo modo, para enterder la estructura interna, la relación con las distintas clases que construyen el programa y las caracteristicas que tienen estas, hemos elaborado un diagrama de clases.
 
