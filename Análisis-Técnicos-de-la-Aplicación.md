@@ -1,1 +1,1 @@
-algo
+# Requisitos del sistema
