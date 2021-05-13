@@ -16,7 +16,9 @@ En el diagrama podemos apreciar tres actores que son completamente independiente
 
 Del mismo modo, para entender la estructura interna, la relación entre las distintas clases que construyen el programa y las características que tienen estas, hemos elaborado un diagrama de clases.
 
-===================================IMAGEN===============================
+<p align= "center">
+<img src="https://github.com/DanielDJAM/Proyecto-DAW1/blob/main/img/3.png"></img>
+</p>
 
 
 
