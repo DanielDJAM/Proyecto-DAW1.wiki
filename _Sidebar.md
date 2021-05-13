@@ -6,7 +6,7 @@
   		<li><a href="https://github.com/DanielDJAM/Proyecto-DAW1/wiki/An%C3%A1lisis-de-la-Aplicaci%C3%B3n#diagrama-de-clases">Diagrama de Clases</li>  
   	</ul>
   </li>
-  <li>Guía de Uso.
+  <li>Análisis Técnicos de la Aplicación.
   	<ul>
   		<li>Registro de Usuario</li>
   		<li>Metodos de pago</li>
