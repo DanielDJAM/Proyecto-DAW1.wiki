@@ -7,3 +7,5 @@ Para poder ejecutar la aplicación en cualquier sistema operativo necesitaremos 
 4. Procesador Pentium 2 a 266 MHz.
 5. Al rededor de 700 KB para almacenar los ficheros y la base de datos de la aplicación.
 6. Un interpretador de código Java para poder ejecutarla.
+
+# Manual de usuario
