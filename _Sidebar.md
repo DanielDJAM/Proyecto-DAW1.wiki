@@ -6,7 +6,7 @@
   		<li><a href="https://github.com/DanielDJAM/Proyecto-DAW1/wiki/An%C3%A1lisis-de-la-Aplicaci%C3%B3n#diagrama-de-clases">Diagrama de Clases</li>  
   	</ul>
   </li>
-  <li><a href="https://github.com/DanielDJAM/Proyecto-DAW1/wiki/An%C3%A1lisis-T%C3%A9cnicos-de-la-Aplicaci%C3%B3n">Análisis Técnicos de la Aplicación.
+  <li><a href="https://github.com/DanielDJAM/Proyecto-DAW1/wiki/An%C3%A1lisis-T%C3%A9cnicos-de-la-Aplicaci%C3%B3n"> Análisis Técnicos de la Aplicación.
   	<ul>
   		<li>Requisitos mínimos</li>
   		<li>Manual de usuario</li>
