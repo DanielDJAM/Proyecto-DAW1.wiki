@@ -3,7 +3,7 @@
 Debido a que la aplicación está completamente desarrollada en Java, necesitaremos tener los siguientes requisitos para poder ejecutar este lenguaje en nuestro equipo:
 *  180 MB de almacenamiento para JRE.
 *  2 MB de almacenamiento para Java Update.
-* JDK 1.8 o superior 
+* JDK 1.8 o superior.
 *  4GB de RAM.
 
 ### 1.1 Maven • SGDB • Interprete
