@@ -7,9 +7,9 @@ Para comprender el desempeño de la aplicación hemos realizado un diagrama de c
 </p>
 
 En el diagrama podemos apreciar tres actores que son completamente independientes tanto entre ellos como por las acciones que pueden realizar.
-1. Visitante: al ejecutar la aplicación, puede visualizar el listado de monedas donde se encuentran todas las monedas con sus características (nombre, valor...) y registrarse para convertirse en usuario.
-2.  Usuario: podrá consultar las monedas individualmente, comprarlas y venderlas.
-3.  Administrador: podrá insertar, modificar o eliminar monedas y eliminar usuarios.
+1. **Visitante**: al ejecutar la aplicación, puede visualizar el listado de monedas donde se encuentran todas las monedas con sus características (nombre, valor...) y registrarse para convertirse en usuario.
+2. **Usuario**: podrá consultar las monedas individualmente, comprarlas y venderlas.
+3.  **Administrador**: podrá insertar, modificar o eliminar monedas y eliminar usuarios.
 
 
 ## Diagrama de Clases
