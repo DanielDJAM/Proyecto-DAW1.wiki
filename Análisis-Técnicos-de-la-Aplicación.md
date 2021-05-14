@@ -9,7 +9,7 @@ A continuación de se detallaran los requisitos recomendados para ejecutar la ap
 
 
 ### Software
-| Nombre| Descripción | verisón|
+| Nombre| Descripción | versión|
 | -- | -- | --|
 | Sistema Operativo| Windows, Mac o Linux | Windows 8 ≥ , MacOS(Capitan ≥), Linux 9 ≥|
 | Java |JRE| 7 ≥|
