@@ -6,7 +6,7 @@ A continuación de se detallaran los requisitos recomendados para ejecutar la ap
 | -- | -- | 
 | RAM:| 4 GB| 
 | Almacenamiento: | 6GB | 
-| Contenido 3-1 | Contenido 3-2 | 
+
 
 ### Software
 | Nombre| Descripción | verisón|
