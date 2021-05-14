@@ -14,3 +14,5 @@ Además como el proyecto necesitas ciertas dependencias que conectan la base de 
 
 
 ##  Manual de usuario
+
+El siguiente manual le permitirá comprender las principales funcionalidades básicas de **Exchange**.
