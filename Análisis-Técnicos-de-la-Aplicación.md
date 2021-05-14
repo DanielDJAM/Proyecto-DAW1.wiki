@@ -1,16 +1,24 @@
-##  Requisitos del sistema
-### 1. Java
-Debido a que la aplicación está completamente desarrollada en Java, necesitaremos tener los siguientes requisitos para poder ejecutar este lenguaje en nuestro equipo:
-*  180 MB de almacenamiento para JRE.
-*  2 MB de almacenamiento para Java Update.
-* JDK 1.8 o superior.
-*  4GB de RAM.
+##  Requisitos de **Exchange**
+A continuación de se detallaran los requisitos recomendados para ejecutar la aplicación **Enchange**.
+### Hardware
 
-### 1.1 Maven • SGDB • Interprete
-Además como el proyecto necesitas ciertas dependencias que conectan la base de datos con este, debemos tener instalado y bien configurado:
-* Maven con su variable de entorno bien configurada.
-* Un sistema de gestión de base de datos (SQLite).
-* Un interprete de código Java para poder ejecutar el programa de forma gráfica (VSC, NetBeans). 
+| Procesador:| AMD Athlon X4 940 3,2 GHz o Intel Core i3 3,4 GHz | 
+| -- | -- | 
+| RAM:| 4 GB| 
+| Almacenamiento: | 6GB | 
+| Contenido 3-1 | Contenido 3-2 | 
+
+### Software
+| Nombre| Descripción | verisón|
+| -- | -- | --|
+| Sistema Operativo| Windows, Mac o Linux | Windows 8 ≥ , MacOS(Capitan ≥), Linux 9 ≥|
+| Java |JRE| 7 ≥|
+| Java Update| ---- | Última versión|
+| JDK| ---- | 1.8 ≥|
+| Maven| con su variable de entorno bien configurada | 3.8.1 ≥|
+| SGDB| SQLite | Última versión|
+| Interprete de código Java| VSC, NetBeans| 8 ≥|
+
 
 
 ##  Manual de usuario
