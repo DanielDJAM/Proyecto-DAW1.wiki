@@ -1,4 +1,4 @@
-# Bienvenido al proyecto Exchange 
+# Exchange 
 
 <p align= "center">
 <img src="https://github.com/DanielDJAM/Proyecto-DAW1/blob/main/img/1.1.jpg"></img>
