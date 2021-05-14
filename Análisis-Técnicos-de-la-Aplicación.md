@@ -6,7 +6,7 @@ Debido a que la aplicación está completamente desarrollada en Java, necesitare
 * JDK 1.8 o superior 
 *  4GB de RAM.
 
-
+### 1.1 Maven • SGDB • Interprete
 Además como el proyecto necesitas ciertas dependencias que conectan la base de datos con este, debemos tener instalado y bien configurado:
 * Maven con su variable de entorno bien configurada.
 * Un sistema de gestión de base de datos (SQLite).
