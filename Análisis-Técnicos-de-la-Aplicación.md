@@ -27,6 +27,8 @@ La forma más sencilla de descargar **Exchange** es ir a la [página principal](
 <img src="https://github.com/DanielDJAM/Proyecto-DAW1/blob/main/img/manual-instalacion1.png"></img>
 </p>
 
+Una vez descargado, descomprimir el fichero **Proyecto-DAW1-main.zip** en una nueva carpeta para tener un entorno más ordenado a la hora de acceder a la aplicación.
+
 
 ##  Manual de usuario
 
