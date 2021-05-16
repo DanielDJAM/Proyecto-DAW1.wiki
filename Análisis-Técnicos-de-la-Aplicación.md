@@ -19,6 +19,8 @@ A continuación de se detallaran los requisitos recomendados para ejecutar la ap
 | SGDB| SQLite | Última versión|
 | Interprete de código Java| VSC, NetBeans| 8 ≥|
 
+## Manual de instalación
+
 
 
 ##  Manual de usuario
