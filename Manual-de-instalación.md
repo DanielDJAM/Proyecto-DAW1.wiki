@@ -25,9 +25,12 @@ WINDOWS
 
 Para poder interactuar con nuestra aplicación, recomendamos el uso de JAVA 8 o superiores. Aqui ofrecemos un enlace a su página. [Descargar Java](https://www.java.com/es/download/ie_manual.jsp)
 
-Maven [Descargar Maven](https://dev.to/vanessa_corredor/instalar-manualmente-maven-en-windows-10-50pb)
+Maven grafico [Descargar Maven](https://dev.to/vanessa_corredor/instalar-manualmente-maven-en-windows-10-50pb)
+Maven comando [Descargar Maven](https://howtodoinjava.com/maven/how-to-install-maven-on-windows/)
 
+LINUX
 
+Maven comando [Descargar Maven](https://maven.apache.org/install.html)
 
 
 ##  Manual de usuario
