@@ -21,16 +21,22 @@ A continuación de se detallaran los requisitos recomendados para ejecutar la ap
 
 ## Instalación
 
+
 WINDOWS
 
-Para poder interactuar con nuestra aplicación, recomendamos el uso de JAVA 8 o superiores. Aqui ofrecemos un enlace a su página. [Descargar Java](https://www.java.com/es/download/ie_manual.jsp)
+Para poder interactuar con nuestra aplicación, recomendamos el uso de **JAVA 8 o superiores**. Aqui ofrecemos un enlace a su página oficial donde podrás descargarlo con mayor facilidad. [Descargar Java](https://www.java.com/es/download/ie_manual.jsp)
 
-Maven grafico [Descargar Maven](https://dev.to/vanessa_corredor/instalar-manualmente-maven-en-windows-10-50pb)
-Maven comando [Descargar Maven](https://howtodoinjava.com/maven/how-to-install-maven-on-windows/)
+También se requiere tener instalado **Maven** superiores a la versión **3.5.0**. A continuación, te proporcionaremos diferentes modos de instalarlo, ya sea mediante CLI (Comandos) o GUI(Entorno gráfico). 
+
+[Descargar Maven Entorno gráfico(GUI).](https://dev.to/vanessa_corredor/instalar-manualmente-maven-en-windows-10-50pb)
+
+[Descargar Maven comando(CLI).](https://howtodoinjava.com/maven/how-to-install-maven-on-windows/)
 
 LINUX
 
-Maven comando [Descargar Maven](https://maven.apache.org/install.html)
+Ya que estamos en la parte de Linux, no vemos la necesidad de disponer de una descarga en Entorno gráfico, ya que pensamos que has tenido un recorrido previo si usas Linux y estás curtido en el campo de la informática. Por ello, facilitamos que lo puedas instalar mediante comandos (CLI).
+
+[Descargar Maven comando(CLI).](https://maven.apache.org/install.html)
 
 
 ##  Manual de usuario
