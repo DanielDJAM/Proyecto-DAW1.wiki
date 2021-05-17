@@ -19,7 +19,7 @@ A continuación de se detallaran los requisitos recomendados para ejecutar la ap
 | SGDB| SQLite | Última versión|
 | Interprete de código Java| VSC, NetBeans| 8 ≥|
 
-## Manual de instalación
+## Instalación
 
 La forma más sencilla de descargar **Exchange** es ir a la [página principal](https://github.com/DanielDJAM/Proyecto-DAW1) donde se encuentra este proyecto, desplegar el panel **Code** y elegir la opción "Download ZIP".
 
