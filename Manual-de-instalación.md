@@ -34,7 +34,9 @@ También se requiere tener instalado **Maven** superiores a la versión **3.5.0*
 
 LINUX
 
-Ya que estamos en la parte de Linux, no vemos la necesidad de disponer de una descarga en Entorno gráfico, ya que pensamos que has tenido un recorrido previo si usas Linux y estás curtido en el campo de la informática. Por ello, facilitamos que lo puedas instalar mediante comandos (CLI).
+Ya que estamos en la parte de Linux, no vemos la necesidad de disponer de una descarga en Entorno gráfico, ya que pensamos que has tenido un recorrido previo si usas distros GNU/Linux y estás curtido en el campo de la informática. Por ello, facilitamos que lo puedas instalar mediante comandos (CLI).
+
+[Descargar Java comandos (CLI).](https://www.java.com/es/download/help/linux_x64_install.html)
 
 [Descargar Maven comando(CLI).](https://maven.apache.org/install.html)
 
