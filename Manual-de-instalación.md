@@ -21,13 +21,7 @@ A continuación de se detallaran los requisitos recomendados para ejecutar la ap
 
 ## Instalación
 
-La forma más sencilla de descargar **Exchange** es ir a la [página principal](https://github.com/DanielDJAM/Proyecto-DAW1) donde se encuentra este proyecto, desplegar el panel **Code** y elegir la opción "Download ZIP".
 
-<p align= "center">
-<img src="https://github.com/DanielDJAM/Proyecto-DAW1/blob/main/img/manual-instalacion1.png"></img>
-</p>
-
-Una vez descargado, descomprimir el fichero **Proyecto-DAW1-main.zip** en una nueva carpeta para tener un entorno más ordenado a la hora de acceder a la aplicación.
 
 
 ##  Manual de usuario
