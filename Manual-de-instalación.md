@@ -21,6 +21,10 @@ A continuación de se detallaran los requisitos recomendados para ejecutar la ap
 
 ## Instalación
 
+WINDOWS
+
+Para poder interactuar con nuestra aplicación, recomendamos el uso de JAVA 8 o superiores. Aqui ofrecemos un enlace a su página. [Descargar Java](https://www.java.com/es/download/ie_manual.jsp)
+
 
 
 
