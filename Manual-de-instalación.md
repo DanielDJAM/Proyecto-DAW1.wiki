@@ -32,7 +32,7 @@ A continuación de se detallaran los requisitos recomendados para ejecutar la ap
 
 Para poder interactuar con nuestra aplicación, recomendamos el uso de **JAVA 8 o superiores**. Aqui ofrecemos un enlace a su página oficial donde podrás descargarlo con mayor facilidad.
 
-También se requiere tener instalado **Maven** superiores a la versión **3.5.0**. A continuación, te proporcionaremos diferentes modos de instalarlo, ya sea mediante CLI (Comandos) o GUI(Entorno gráfico).
+También se requiere tener instalado **Maven** superiores a la versión **3.5.0**. A continuación, te proporcionaremos diferentes modos de instalarlo, ya sea mediante CLI (Comandos) o GUI(Entorno gráfico). Para poder lanzar y manipular nuestro código, se requiere Visual Studio Code (VSC) en cualquier versión, es indiferente.
 
 Por último, necesitaremos un Java Development Kit (JDK) versiones superiores a la 8. Puedes descargarlo desde su página oficial más abajo.
 
@@ -51,6 +51,8 @@ Por último, necesitaremos un Java Development Kit (JDK) versiones superiores a 
 
 * Java Development Kit (JDK) Comandos (CLI): [Descargar JDK(CLI).](https://docs.oracle.com/en/java/javase/11/install/installation-jdk-microsoft-windows-platforms.html#GUID-A7E27B90-A28D-4237-9383-A58B416071CA)
 
+* Visual Studio Code (VSC) Entorno gráfico: [Descargar VSC (GUI).](https://www.mclibre.org/consultar/informatica/lecciones/vsc-instalacion.html)
+
 <br>
 
 ### GNU/Linux
@@ -63,6 +65,8 @@ Ya que estamos en la parte de Linux, no vemos la necesidad de disponer de una de
 * Maven desde la página oficial: [Descargar Maven comando(CLI).](https://maven.apache.org/install.html)
 
 * JDK : [Descargar JDK comandos (CLI).](https://docs.oracle.com/en/java/javase/11/install/installation-jdk-linux-platforms.html#GUID-737A84E4-2EFF-4D38-8E60-3E29D1B884B8)
+
+* Visual Studio Code (VSC): [Descargar VSC (CLI).](https://ubunlog.com/visual-studio-code-editor-codigo-abierto-ubuntu-20-04/)
 
 <br>
 
