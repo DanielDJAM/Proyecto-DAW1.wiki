@@ -78,8 +78,10 @@ El siguiente manual le permitirá comprender las principales funcionalidades bá
 
 <br>
 
+| Opciones | Descripción | 
+| -- | -- | 
 | 1. Log in. | Si ya eres un usuario registrado, puedes acceder a la aplicación mediante el email y la contraseña. |
-| 2. Registrarse. | Si no eres miembro, puedes registrarte para poder acceder a nuestra aplicación. |
+| 2. Registrarse. | Si no eres miembro, puedes registrarte para poder acceder a nuestra aplicación. | 
 | 3. Listar Top 10 criptomonedas. | Se listarán las top 10 criptomonedas sin que ser miembro sea necesario. |
 | 4. Listar criptomonedas. | Se listarán tantas criptomonedas como desees. |
 | 5. Salir. | Salir de la aplicación. |
