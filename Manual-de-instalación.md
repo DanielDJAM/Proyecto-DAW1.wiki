@@ -89,3 +89,52 @@ El siguiente manual le permitirá comprender las principales funcionalidades bá
 <br>
 
 <img src="https://github.com/DanielDJAM/Proyecto-DAW1/blob/main/img/menu.png"></img>
+
+### Menu de registro.
+
+<br>
+
+| Opciones | Descripción | 
+| -- | -- | 
+| 1. Datos Personales. | Datos personales del usuario. |
+| 2. Direccion. | Direccion del usuario. | 
+| 3. Metodo de pago. | Datos de la tarjeta de crédito del usuario. |
+| 4. Datos de Miembro. | Datos del miembro como el email y la contraseña. |
+| 5. Ver el estado del registro. | Podrás ver la progresión sobre la creación del Miembro. |
+| 6. Finalizar Registro. | Finalización del registro. |
+| 7. Salir. | Salir de la aplicación. |
+
+<br>
+
+<img src="https://github.com/DanielDJAM/Proyecto-DAW1/blob/main/img/menu2.png"></img>
+
+### Menu de Configuración.
+
+<br>
+
+| Opciones | Descripción | 
+| -- | -- | 
+| 1. Cambiar mis datos. | Podrás cambiar todos los datos que obtuvimos en el registro. |
+| 2. Eliminar mi cuenta. | Procederá a la eliminación definitiva de la cuenta. | 
+| 3. Salir. | Salir de la aplicación. |
+
+<br>
+
+<img src="https://github.com/DanielDJAM/Proyecto-DAW1/blob/main/img/menu3.png"></img>
+
+### Menu de Mercado.
+
+<br>
+
+| Opciones | Descripción | 
+| -- | -- | 
+| 1. Comprar. | Si tienes saldo, podrás comprar cualquier cryptomoneda. |
+| 2. Vender. | Si posees alguna cryptomoneda, podrás venderla. | 
+| 3. Listar mis monedas. | Se listarán todas las monedas que tenga el miembro en su cartera, así como su cantidad. |
+| 4. Listar Top 10 criptomonedas. | Se listarán las top 10 criptomonedas sin que ser miembro sea necesario. |
+| 5. Listar criptomonedas. | Se listarán tantas criptomonedas como desees. |
+| 6. Salir. | Salir de la aplicación. |
+
+<br>
+
+<img src="https://github.com/DanielDJAM/Proyecto-DAW1/blob/main/img/menu4.png"></img>
